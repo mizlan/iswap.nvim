@@ -25,6 +25,10 @@ For [lazy.nvim](https://github.com/folke/lazy.nvim):
 }
 ```
 
+In Neovim, see `:help iswap` and `:help iswap-configuration`.
+After editing usage or configuration, regenerate the help from the project root
+with `nvim --headless -u NONE -l scripts/help.lua`.
+
 ## usage
 
 Run the command `:ISwap` when your cursor is in a location that is suitable for
@@ -41,6 +45,8 @@ Use `:ISwapNode` to swap two arbitrary adjacent nodes. Again, `:ISwapNodeWith`
 picks the cursor element automatically as one of the elements.
 `:ISwapNodeWith{Left,Right}` are provided as shortcuts to swap the cursor node
 with its immediate left and right node respectively.
+
+Use `:ISwapWithLeft` or `:ISwapWithRight` to swap a list item with its neighbour.
 
 For all of the above commands, there is an equivalent `:IMove*` command that
 will 'move' the node to the chosen position, rather than swapping. This is
